@@ -23,7 +23,7 @@ A topic is complete only when its completion criteria have been satisfied.
 
 ## Milestone 0 — Laboratory Foundation
 
-**Status:** In progress
+**Status:** Complete
 
 ### Objective
 
@@ -45,8 +45,8 @@ Establish a clean, reproducible environment for studying programs across source,
 * [x] Inspect the executable with binary tools.
 * [x] Add the first high-level systems mental map.
 * [x] Review the repository foundation.
-* [ ] Create the initial Git commit.
-* [ ] Publish the repository under `edgemindstudio`.
+* [x] Create the initial Git commit.
+* [x] Publish the repository under `edgemindstudio`.
 
 ### Completion Criteria
 
