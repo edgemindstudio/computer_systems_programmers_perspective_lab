@@ -1,0 +1,61 @@
+# Build directories
+
+build/
+bin/
+lib/
+
+# Compiled objects and binaries
+
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.out
+*.exe
+
+# Generated compiler artifacts
+
+*.i
+*.ii
+*.s
+*.bc
+*.ll
+*.d
+
+# Debugging and profiling output
+
+core
+core.*
+*.prof
+*.gcda
+*.gcno
+*.gcov
+perf.data
+perf.data.old
+
+# Sanitizer and analysis output
+
+asan.*
+ubsan.*
+tsan.*
+valgrind.*
+
+# Temporary files
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE and editor metadata
+
+.vscode/
+.idea/
+
+# Generated observations that are not intentionally preserved
+
+observations/**/*.log
+observations/**/*.tmp
